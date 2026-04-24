@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="/css/bootstrap.min.css" />
+  </head>
+  <body>
+    <div class="bg-dark text-white text-center p-3 fs-4">
+      EventSphere Admin Dashboard
+    </div>
+
+    <div class="bg-dark text-white p-3">
+      <h5 class="mb-0">Welcome, <%= user.name %></h5>
+    </div>
+
+    <div class="container mt-4">
+      <div
+        class="d-flex justify-content-between align-items-center p-3 bg-light rounded shadow-sm"
+      >
+        <!-- Left -->
+        <div>
+          <h3 class="mb-0">Add Services</h3>
+          <small class="text-muted">Manage all services here</small>
+        </div>
+
+        <!-- Right -->
+        <div>
+          <a href="/admin/add-service" class="btn btn-warning me-2">
+            + Add Service
+          </a>
+          <a href="/admin" class="btn btn-outline-danger"> Logout </a>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="container mt-4">
+      <div
+        class="d-flex justify-content-between align-items-center p-3 bg-light rounded shadow-sm"
+      >
+        <!-- Left -->
+        <div>
+          <h3 class="mb-0">Services</h3>
+          <small class="text-muted">Manage all services here</small>
+        </div>
+
+        <!-- Right -->
+        <div>
+          <a href="/services" class="btn btn-warning me-2">
+            view services
+          </a>
+          <a href="/admin" class="btn btn-outline-danger"> Logout </a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,48 @@
+<section class="services py-5 bg-light">
+  <div class="container">
+
+    <!-- Section Heading -->
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Explore Local Events</h2>
+      <p class="text-muted">
+        From college fests to tech meetups — find events that match your interests.
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <% services.forEach(service => { %>
+        <div class="col-md-4">
+          <div class="card h-100 text-center p-4 shadow-sm">
+
+            
+            <img 
+              src="data:image/png;base64,<%= service.image.toString('base64') %>"
+              class="rounded mb-3"
+              height="170"
+              style="object-fit:cover;"
+            >
+
+       
+            <h5 class="fw-bold"><%= service.title %></h5>
+
+       
+            <p class="text-primary fw-bold fs-5">₹<%= service.price %></p>
+
+            <a href="/book/<%= service._id %>" class="btn btn-primary btn-sm">
+              Book Event
+            </a>
+
+          </div>
+        </div>
+      <% }) %>
+
+    </div>
+
+    <div class="text-center mt-5">
+      <h4 class="fw-bold mb-3">Ready to explore or host events?</h4>
+      <a href="/services" class="btn btn-primary me-3">Browse Events</a>
+    </div>
+
+  </div>
+</section>

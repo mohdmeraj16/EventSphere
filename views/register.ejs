@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join EventSphere</title>
+
+  <link rel="stylesheet" href="/css/bootstrap.min.css">
+</head>
+
+<body class="bg-light">
+
+<!-- Header -->
+<div class="bg-dark text-white text-center p-3 fs-4">
+  EventSphere
+</div>
+
+<div class="container d-flex justify-content-center align-items-center" style="min-height: 90vh;">
+  
+  <div class="card shadow-sm p-4" style="width: 100%; max-width: 450px;">
+
+    <!-- SIGNUP FORM (DEFAULT VISIBLE) -->
+    <form id="signupForm" action="/user/register" method="POST">
+
+      <h4 class="text-center mb-3 fw-bold">Create Your Account</h4>
+
+      <div class="mb-3">
+        <label class="form-label">Full Name</label>
+        <input type="text" name="fullname" class="form-control" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input type="email" name="email" class="form-control" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Password</label>
+        <input type="password" name="password" class="form-control" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Confirm Password</label>
+        <input type="password" name="confirmPassword" class="form-control" required>
+      </div>
+
+      <button type="submit" class="btn btn-primary w-100">
+        Join EventSphere
+      </button>
+
+      <p class="text-center mt-3">
+        Already have an account?
+        <a href="#" onclick="showLogin()" class="text-decoration-none">Login</a>
+      </p>
+
+    </form>
+
+    <!-- LOGIN FORM (HIDDEN INITIALLY) -->
+    <form id="loginForm" action="/user/login" method="POST" style="display: none;">
+
+      <h4 class="text-center mb-3 fw-bold">Login</h4>
+
+      <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input type="email" name="email" class="form-control" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Password</label>
+        <input type="password" name="password" class="form-control" required>
+      </div>
+
+      <button type="submit" class="btn btn-dark w-100">
+        Login
+      </button>
+
+      <p class="text-center mt-3">
+        Don't have an account?
+        <a href="#" onclick="showSignup()" class="text-decoration-none">Sign Up</a>
+      </p>
+
+    </form>
+
+  </div>
+
+</div>
+
+<script>
+  function showLogin() {
+    document.getElementById("signupForm").style.display = "none";
+    document.getElementById("loginForm").style.display = "block";
+  }
+
+  function showSignup() {
+    document.getElementById("loginForm").style.display = "none";
+    document.getElementById("signupForm").style.display = "block";
+  }
+</script>
+
+<script src="/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

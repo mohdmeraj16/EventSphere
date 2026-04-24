@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+<!-- Header -->
+<div class="bg-gray-900 text-white text-center p-3 text-lg font-semibold">
+  Admin Login
+</div>
+
+<!-- Centered Form -->
+<div class="min-h-screen flex items-center justify-center px-4">
+
+  <form method="POST" action="/admin/login"
+        class="bg-white rounded-lg shadow-xl text-sm text-gray-500 border border-gray-200 p-8 py-10 w-full max-w-sm">
+
+    <!-- Heading -->
+    <p class="text-2xl font-medium text-center text-gray-800">
+      <span class="text-indigo-500">Admin</span> Login
+    </p>
+
+    <!-- Email -->
+    <div class="mt-4">
+      <label class="block">Email</label>
+      <input type="email" name="email" placeholder="Email" required
+        class="border border-gray-200 rounded w-full p-2 mt-1 outline-indigo-500">
+    </div>
+
+    <!-- Password -->
+    <div class="mt-4">
+      <label class="block">Password</label>
+      <input type="password" name="password" placeholder="Password" required
+        class="border border-gray-200 rounded w-full p-2 mt-1 outline-indigo-500">
+    </div>
+
+    <!-- Remember + Forgot -->
+    <div class="flex justify-between items-center mt-4 text-sm">
+      <label class="flex items-center gap-1">
+        <input type="checkbox">
+        Remember me
+      </label>
+
+      <a href="#" class="text-indigo-500 hover:underline">
+        Forgot Password?
+      </a>
+    </div>
+
+    <!-- Button -->
+    <button type="submit"
+      class="bg-indigo-500 hover:bg-indigo-600 transition-all text-white w-full py-2 rounded-md mt-4 cursor-pointer">
+      Login
+    </button>
+
+    <!-- Cancel -->
+    <p class="text-center mt-3">
+      <a href="/" class="text-red-500 font-semibold">Cancel</a>
+    </p>
+
+  </form>
+
+</div>
+
+</body>
+</html>

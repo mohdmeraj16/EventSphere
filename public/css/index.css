@@ -1,0 +1,104 @@
+.hero{
+ background-image: linear-gradient(rgba(0, 0, 0, 0.192),rgba(0, 0, 0, 0.146)),url(../images/banner.jpg);
+  height: 100vh;
+  background-size: cover;       
+  background-position: center;   
+  background-repeat: no-repeat;  
+  text-align: center;
+}
+.hero-text{
+    color: azure;
+    /* padding-top: 10vh; */
+}
+
+.footer-link {
+  color: #bbb;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 8px;
+  transition: 0.3s;
+}
+.footer-link:hover {
+  color: #fff;
+}
+
+.social-icon {
+  color: #bbb;
+  font-size: 18px;
+  transition: 0.3s;
+}
+.social-icon:hover {
+  color: #ffc107;
+}
+
+.admin{
+    height: 10vh;
+}
+
+/* Background */
+/* body {
+    background: #f5f7fa;
+} */
+
+/* Header */
+/* .bg-dark {
+    letter-spacing: 1px;
+    font-weight: 600;
+} */
+
+/* Card-like form section */
+/* .container {
+    background: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+} */
+
+/* Image styling */
+img {
+    border-radius: 10px;
+}
+
+/* Input fields */
+.form-control {
+    height: 45px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.form-control:focus {
+    box-shadow: none;
+    border-color: #000;
+}
+
+/* Button */
+.btn-dark {
+    border-radius: 8px;
+    padding: 10px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn-dark:hover {
+    background: #333;
+}
+
+/* Responsive spacing */
+@media (max-width: 992px) {
+    .container {
+        padding: 20px;
+    }
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+  margin-top: 0;
+}
+
+.dropdown-toggle::after {
+  transition: transform 0.2s;
+}
+
+.dropdown:hover .dropdown-toggle::after {
+  transform: rotate(180deg);
+}

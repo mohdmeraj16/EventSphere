@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Authentication</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+<!-- Header -->
+<div class="bg-gray-900 text-white text-center p-3 text-lg font-semibold">
+  User Login
+</div>
+
+<!-- Main Section -->
+<div class="min-h-screen flex items-center justify-center px-4">
+
+  <!-- FORM CARD -->
+  <div class="bg-white rounded-lg shadow-xl text-sm text-gray-500 border border-gray-200 p-8 py-10 w-full max-w-sm">
+
+    <!-- LOGIN FORM -->
+    <form id="loginForm" action="/login" method="POST">
+
+      <p class="text-2xl font-medium text-center text-gray-800">
+        <span class="text-indigo-500">User</span> Login
+      </p>
+
+      <div class="mt-4">
+        <label class="block">Email</label>
+        <input type="email" name="email" placeholder="Email" required
+          class="border border-gray-200 rounded w-full p-2 mt-1 outline-indigo-500">
+      </div>
+
+      <div class="mt-4">
+        <label class="block">Password</label>
+        <input type="password" name="password" placeholder="Password" required
+          class="border border-gray-200 rounded w-full p-2 mt-1 outline-indigo-500">
+      </div>
+
+      <!-- Remember + Forgot -->
+      <div class="flex justify-between items-center mt-4 text-sm">
+        <label class="flex items-center gap-1">
+          <input type="checkbox">
+          Remember me
+        </label>
+
+        <a href="#" class="text-indigo-500 hover:underline">
+          Forgot Password?
+        </a>
+      </div>
+
+      <button type="submit"
+        class="bg-indigo-500 hover:bg-indigo-600 transition-all text-white w-full py-2 rounded-md mt-4">
+        Login
+      </button>
+
+      <p class="mt-4 text-center">
+        Don't have an account?
+        <a href="#" onclick="showSignup()" class="text-indigo-500">
+          Sign Up
+        </a>
+      </p>
+
+    </form>
+
+    <!-- SIGNUP FORM -->
+    <form id="signupForm" action="/admin" method="POST" class="hidden">
+
+      <p class="text-2xl font-medium text-center text-gray-800">
+        <span class="text-indigo-500">User</span> Sign Up
+      </p>
+
+      <div class="mt-4">
+        <label class="block">Name</label>
+        <input type="text" name="fullname" placeholder="Name" required 
+          class="border border-gray-200 rounded w-full p-2 mt-1 outline-indigo-500">
+      </div>
+
+      <div class="mt-4">
+        <label class="block">Email</label>
+        <input type="email" name="email" placeholder="Email" required
+          class="border border-gray-200 rounded w-full p-2 mt-1 outline-indigo-500">
+      </div>
+
+      <div class="mt-4">
+        <label class="block">Password</label>
+        <input type="password" name="password" placeholder="Password" required
+          class="border border-gray-200 rounded w-full p-2 mt-1 outline-indigo-500">
+      </div>
+
+      <button type="submit"
+        class="bg-indigo-500 hover:bg-indigo-600 text-white w-full py-2 rounded-md mt-4">
+        Sign Up
+      </button>
+
+      <p class="mt-4 text-center">
+        Already have an account?
+        <a href="#" onclick="showLogin()" class="text-indigo-500">
+          Login
+        </a>
+      </p>
+
+    </form>
+
+  </div>
+</div>
+
+<script>
+function showSignup() {
+  document.getElementById("loginForm").classList.add("hidden");
+  document.getElementById("signupForm").classList.remove("hidden");
+}
+
+function showLogin() {
+  document.getElementById("signupForm").classList.add("hidden");
+  document.getElementById("loginForm").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>

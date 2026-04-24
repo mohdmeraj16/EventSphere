@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Event</title>
+
+    <link rel="stylesheet" href="/css/bootstrap.min.css">
+</head>
+
+<body>
+
+<!-- Header -->
+<div class="bg-dark text-white text-center p-3 fs-4">
+    Add Event (Admin Panel)
+</div>
+
+<!-- Form -->
+<div class="container mt-5">
+    <form action="/admin/add-services" method="POST" enctype="multipart/form-data">
+
+        <!-- Event Title -->
+        <div class="mb-3">
+            <label class="form-label">Event Title</label>
+            <input type="text" name="title" class="form-control" required>
+        </div>
+
+        <input type="number" name="price" class="form-control" placeholder="₹ Enter price">
+
+        <!-- Description -->
+        <div class="mb-3">
+            <label class="form-label">Description</label>
+            <textarea name="description" class="form-control" rows="4" required></textarea>
+        </div>
+
+        <!-- Date & Time -->
+        <!-- <div class="mb-3">
+            <label class="form-label">Date & Time</label>
+            <input type="datetime-local" name="date" class="form-control" required>
+        </div> -->
+
+        <!-- Location -->
+        <div class="mb-3">
+            <label class="form-label">Location</label>
+            <input type="text" name="location" class="form-control" required>
+        </div>
+
+        <!-- Category -->
+        <!-- <div class="mb-3">
+            <label class="form-label">Category</label>
+            <select name="category" class="form-select" required>
+                <option value="">Select Category</option>
+                <option value="Tech">Tech</option>
+                <option value="Fest">Fest</option>
+                <option value="Sports">Sports</option>
+                <option value="Workshop">Workshop</option>
+                <option value="Other">Other</option>
+            </select>
+        </div> -->
+
+        <!-- Image Upload -->
+        <div class="mb-3">
+            <label class="form-label">Event Image</label>
+            <input type="file" name="image" class="form-control">
+        </div>
+
+        <!-- Buttons -->
+        <div class="mt-3">
+            <button type="submit" class="btn btn-warning">+ Add Event</button>
+            <a href="/admin/dashboard" class="btn btn-danger">Cancel</a>
+            <br>
+        </div>
+
+    </form>
+</div>
+
+<script src="/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

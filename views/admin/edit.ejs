@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Edit Service</title>
+    <link rel="stylesheet" href="/css/bootstrap.min.css" />
+  </head>
+  <body>
+    <div class="container mt-5">
+      <h2>Edit Service</h2>
+      <form action="/admin/update/<%= service._id %>" method="POST">
+        <div class="mb-3">
+          <label>Title</label>
+          <input
+            type="text"
+            name="title"
+            value="<%= service.title %>"
+            class="form-control"
+          />
+        </div>
+
+        <div class="mb-3">
+          <label>Price</label>
+          <input
+            type="number"
+            name="price"
+            value="<%= service.price %>"
+            class="form-control"
+          />
+        </div>
+
+        <div class="mb-3">
+        <label>Description</label>
+        <textarea name="description" class="form-control" rows="4"><%= service.description %></textarea>
+        </div>
+        <button class="btn btn-success">Update</button>
+        <a href="/admin/dashboard" class="btn btn-danger">Cancel</a>
+      </form>
+    </div>
+  </body>
+</html>

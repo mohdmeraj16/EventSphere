@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/bootstrap.min.css">
+
+    <title>All Events</title>
+</head>
+
+<body>
+    <div class="container mt-5">
+
+
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h3 class="fw-bold">All Services</h3>
+        </div>
+
+        <div class="card shadow-lg border-0">
+            <div class="card-body">
+
+                <div class="table-responsive">
+                    <table class="table table-hover align-middle text-center">
+
+                        <thead class="table-dark">
+                            <tr>
+                                <th>Event Image</th>
+                                <th>Event Title</th>
+                                <th>Event Description</th>
+                                <th>Event Location</th>
+                                <th>Event Price</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <% services.forEach(service=> { %>
+                                <tr>
+                                    <td>
+                                        <img src="data:image/png;base64,<%= service.image.toString('base64') %>"
+                                            width="90" height="70" class="rounded shadow-sm border">
+                                    </td>
+
+                                    <td class="fw-semibold fs-6">
+                                        <%= service.title %>
+                                    </td>
+
+                                    <td class="fw-semibold fs-6">
+                                        <%= service.description %>
+                                    </td>
+
+                                    <td class="fw-semibold fs-6">
+                                        <%= service.location %>
+                                    </td>
+
+                                    <td class="fw-bold text-success fs-5">
+                                        ₹<%= service.price %>
+                                    </td>
+
+                                    <td class="fw-semibold fs-6">
+                                        <a href="/admin/edit/<%= service._id %>" class="btn btn-warning btn-sm">
+                                            Edit
+                                        </a>
+                                        <form action="/admin/delete/<%= service._id %>" method="POST" style="display:inline;">
+                                            <button class="btn btn-danger btn-sm">Delete</button>
+                                        </form>
+                                    </td>
+
+                                </tr>
+                                <% }) %>
+                        </tbody>
+
+                    </table>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</body>
+<script src="/js/bootstrap.bundle.min.js"></script>
+
+</html>
